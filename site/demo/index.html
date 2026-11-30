@@ -151,6 +151,12 @@ tr:last-child td{border-bottom:0}
 .score-grid div{background:var(--panel2);border:1px solid var(--line);border-radius:9px;padding:6px 8px}
 .score-grid span{display:block;font-size:10.5px;color:var(--muted);font-weight:650}
 .score-grid b{font-size:14px}
+.mt5-chip{cursor:pointer;border:0;font:inherit;font-weight:800}
+.mt5-chip.up{background:rgba(38,194,129,.16);color:var(--up)}.mt5-chip.down{background:rgba(239,83,80,.16);color:var(--down)}
+.mt5-in{display:flex;gap:6px;margin-top:8px}
+.mt5-in input{flex:1;min-width:0;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:8px;padding:6px 8px;font:inherit;font-size:12px}
+.mt5-tbl td,.mt5-tbl th{white-space:nowrap;padding:5px 4px;font-size:12px}
+.mt5-sub{font-size:11px;color:var(--muted);font-weight:650;margin:10px 0 4px}
 .bt-in{display:flex;flex-wrap:wrap;gap:6px 14px;margin-top:8px;font-size:11.5px;color:var(--muted);font-weight:650}
 .bt-in label{display:flex;align-items:center;gap:6px}
 .bt-in input{width:68px;background:var(--panel2);color:var(--text);border:1px solid var(--line);border-radius:7px;padding:3px 6px;font:inherit;font-variant-numeric:tabular-nums}
@@ -313,6 +319,7 @@ tr:last-child td{border-bottom:0}
         <span class="spacer"></span>
         <span class="price-now num" id="px-now">—</span>
         <span class="pill num" id="px-chg">—</span>
+        <button type="button" class="pill num mt5-chip" id="mt5-chip" title="Lãi/lỗ đang chạy trên MT5 (bấm để xem)" hidden></button>
       </div>
       <div class="chart-box">
         <div id="chart"></div>
@@ -390,7 +397,7 @@ tr:last-child td{border-bottom:0}
         </div>
       </div>
 
-      <div class="scroll" id="p-ea" hidden></div>
+      <div class="scroll" id="p-ea" hidden><div id="mt5-box"></div><div id="ea-demo"></div></div>
       <div class="scroll" id="p-sig" hidden></div>
       <div class="scroll" id="p-noti" hidden></div>
     </aside>
@@ -1479,7 +1486,7 @@ const EAS = [
   { id: 'ea3', name: 'Lướt phiên Âu', desc: 'Chỉ hoạt động 15:00–19:00, cần dòng tiền 4/5 khung cùng chiều.', on: false },
 ];
 function renderEa() {
-  $('#p-ea').innerHTML = `<div class="card" style="font-size:12px;color:var(--muted)">Các EA dưới đây chỉ là minh họa giao diện, không kết nối tài khoản nào và không đặt lệnh.</div>` +
+  $('#ea-demo').innerHTML = `<div class="card" style="font-size:12px;color:var(--muted)">Các EA dưới đây chỉ là minh họa giao diện, không kết nối tài khoản nào và không đặt lệnh.</div>` +
     EAS.map((e, i) => {
       let r = 1000 + i * 77; const pts = []; let v = 0; for (let k = 0; k < 40; k++) { r = (r * 9301 + 49297) % 233280; v += (r / 233280 - 0.45) * 3; pts.push(v); }
       const mn = Math.min(...pts), mx = Math.max(...pts), sp = mx - mn || 1;
@@ -1490,6 +1497,113 @@ function renderEa() {
         <div class="ea-stats"><span class="muted">Mô phỏng 40 phiên</span><span>Kết quả <b class="${pts[39] >= 0 ? 'up' : 'down'}">${pts[39] >= 0 ? '+' : ''}${f2(pts[39])}%</b></span></div></div>`;
     }).join('');
   $$('[data-ea]').forEach((s) => s.addEventListener('change', () => pushNoti(`EA "${EAS.find((e) => e.id === s.dataset.ea).name}" đã ${s.checked ? 'bật' : 'tắt'} (demo)`, 'wait')));
+}
+
+// ================================================================ TÀI KHOẢN MT5 (cầu nối trên VPS, chỉ đọc)
+// Cầu nối mt5-bridge/bridge.py chạy trên VPS, trả JSON tài khoản/lệnh/chỉ báo qua Cloudflare Tunnel.
+// Chuỗi kết nối "https://….trycloudflare.com#MÃ_KHÓA" chỉ lưu trong trình duyệt của người nhập;
+// mã khóa gửi bằng header X-Key, không bao giờ nằm trên địa chỉ trang. Người khác mở trang không thấy gì.
+const MT5 = { url: '', key: '', data: null, err: '', at: 0, busy: false, lines: [], timer: null };
+const escH = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+function mt5Parse(s) {
+  const m = String(s || '').trim().match(/^(https:\/\/[a-z0-9.-]+|http:\/\/(?:127\.0\.0\.1|localhost)(?::\d+)?)\/?#([A-Za-z0-9_-]{16,})$/i);
+  return m ? { url: m[1], key: m[2] } : null;
+}
+function mt5Load() { const c = mt5Parse(store.get('tv-mt5')); if (c) { MT5.url = c.url; MT5.key = c.key; } }
+async function mt5Poll() {
+  if (!MT5.url || MT5.busy || document.hidden) return;
+  MT5.busy = true;
+  try {
+    const ctl = new AbortController(); const to = setTimeout(() => ctl.abort(), 6000);
+    const r = await fetch(`${MT5.url}/api/state`, { headers: { 'X-Key': MT5.key }, cache: 'no-store', signal: ctl.signal }); clearTimeout(to);
+    const j = r.status === 401 ? { ok: false, err: 'Sai mã khóa: dán lại chuỗi kết nối mới nhất từ VPS' } : await r.json();
+    if (j.ok) { MT5.data = j; MT5.err = ''; MT5.at = Date.now(); } else MT5.err = j.err || 'Cầu nối báo lỗi';
+  } catch { MT5.err = 'Không kết nối được cầu nối (VPS tắt, cầu nối chưa chạy hoặc địa chỉ đã đổi sau khi khởi động lại)'; }
+  MT5.busy = false; renderMT5(); mt5Lines();
+}
+function mt5Start() { clearInterval(MT5.timer); if (MT5.url) { mt5Poll(); MT5.timer = setInterval(mt5Poll, 3000); } }
+const money = (x, cur = '') => (x == null ? '—' : `${x >= 0 ? '+' : '−'}${f2(Math.abs(x))}${cur === 'USD' ? '$' : cur ? ` ${cur}` : ''}`);
+const mcls = (x) => (x > 0 ? 'up' : x < 0 ? 'down' : '');
+function renderMT5() {
+  const box = $('#mt5-box'); if (!box) return;
+  const chip = $('#mt5-chip'); const d = MT5.data; const fresh = d && Date.now() - MT5.at < 30000;
+  if (chip) {
+    chip.hidden = !(MT5.url && d);
+    if (d) { const fl = d.account.profit; chip.className = `pill num mt5-chip ${fresh ? mcls(fl) : ''}`; chip.textContent = `MT5 ${money(fl, d.account.currency)}${fresh ? '' : ' ⚠'}`; }
+  }
+  if (!MT5.url) {
+    box.innerHTML = `<div class="card"><div class="card-h"><h3><i></i>Tài khoản MT5</h3><span class="pill wait">CHƯA KẾT NỐI</span></div>
+      <p class="note" style="margin-top:0">Hiện lãi/lỗ tiền thật, lệnh đang mở và chỉ báo từ MT5 trên VPS của anh. Chạy cầu nối <b>mt5-bridge</b> trên VPS rồi dán chuỗi kết nối nó in ra (dạng <span class="num">https://….trycloudflare.com#mã</span>) vào ô dưới.</p>
+      <div class="mt5-in"><input type="password" id="mt5-conn" placeholder="Dán chuỗi kết nối" autocomplete="off" spellcheck="false"><button class="ghost" type="button" id="mt5-go">Kết nối</button></div>
+      <p class="note">Chuỗi chỉ lưu trong trình duyệt này. Người khác mở trang không thấy tài khoản. Cầu nối chỉ đọc, không đặt hay đóng lệnh.</p></div>`;
+    return;
+  }
+  if (!d) {
+    box.innerHTML = `<div class="card"><div class="card-h"><h3><i></i>Tài khoản MT5</h3><span class="pill wait">${MT5.err ? 'LỖI' : 'ĐANG KẾT NỐI'}</span></div>
+      <p class="note" style="margin-top:0">${escH(MT5.err || 'Đang hỏi cầu nối trên VPS…')}</p>
+      <button class="ghost" type="button" id="mt5-off">Đổi chuỗi kết nối</button></div>`;
+    return;
+  }
+  const a = d.account, cur = a.currency, pos = d.positions || [], td = d.today || { profit: 0, deals: [] };
+  const ago = Math.round((Date.now() - MT5.at) / 1000);
+  const tk = d.tick, lb = DATA.M1[DATA.M1.length - 1];
+  const diff = tk && lb && isGold() ? lb.c - (tk.bid + tk.ask) / 2 : null;
+  const ind = d.indicators;
+  const indHtml = !ind ? '<p class="note">Chưa có dữ liệu chỉ báo. Gắn EA <b>TramVangChiBao</b> lên biểu đồ MT5 và điền tên chỉ báo của anh.</p>'
+    : `<div class="mt5-sub">Chỉ báo · ${escH(ind.symbol)} ${escH(ind.tf)}${ind.age > 30 ? ` · <span class="down">EA chưa cập nhật ${f0(ind.age)} giây</span>` : ''}</div>` +
+      (ind.items || []).map((it) => `<div class="trow"><i style="background:var(--accent)"></i><span>${escH(it.name)}</span><b>${it.ok === false ? '<span class="down">không mở được chỉ báo</span>'
+        : (it.buffers || []).map((b) => `<span class="faint">#${b.i}</span> <span class="num">${b.cur == null ? '—' : f2(b.cur)}</span>${b.prev != null ? ` <span class="faint">(trước ${f2(b.prev)})</span>` : ''}${b.cur == null && b.last != null ? ` <span class="faint">· gần nhất ${f2(b.last)}, ${b.ago} nến trước</span>` : ''}`).join(' · ')}</b></div>`).join('');
+  box.innerHTML = `<div class="card">
+    <div class="card-h"><h3><i></i>Tài khoản MT5${d.mock ? ' · GIẢ LẬP' : ''}</h3><span class="pill ${fresh ? 'buy' : 'wait'}">${fresh ? `${ago}s trước` : 'MẤT KẾT NỐI'}</span></div>
+    <div class="faint" style="font-size:11px;margin:-2px 0 6px">${escH(a.name)} · ${escH(a.server)} · TK ${escH(a.login)} · 1:${f0(a.leverage)}</div>
+    ${MT5.err ? `<p class="note down" style="margin:0 0 6px">${escH(MT5.err)}</p>` : ''}
+    <div class="score-grid">
+      <div><span>Lãi/lỗ đang chạy</span><b class="num ${mcls(a.profit)}">${money(a.profit, cur)}</b></div>
+      <div><span>Đã chốt hôm nay</span><b class="num ${mcls(td.profit)}">${money(td.profit, cur)}</b></div>
+      <div><span>Vốn thực</span><b class="num">${f2(a.equity)}</b></div>
+      <div><span>Số dư</span><b class="num">${f2(a.balance)}</b></div>
+      <div><span>Ký quỹ tự do</span><b class="num">${f2(a.free)}</b></div>
+      <div><span>Mức ký quỹ</span><b class="num ${a.level && a.level < 200 ? 'down' : ''}">${a.level ? `${f0(a.level)}%` : '—'}</b></div>
+    </div>
+    ${tk ? `<div class="mt5-sub">Giá ${escH(d.symbol)} trên MT5: <b class="num">${f2(tk.bid)} / ${f2(tk.ask)}</b>${diff != null ? ` · biểu đồ ${PROD().code} lệch ${diff >= 0 ? '+' : ''}${f2(diff)}` : ''}</div>` : ''}
+    <div class="mt5-sub">Lệnh đang mở (${pos.length})</div>
+    ${pos.length ? `<div class="tbl-wrap"><table class="mt5-tbl"><thead><tr><th>Mã</th><th>Lệnh</th><th>Lot</th><th>Vào</th><th>SL</th><th>TP</th><th>Lãi/lỗ</th></tr></thead><tbody>
+      ${pos.map((p) => `<tr title="${escH(p.comment)}"><td>${escH(p.symbol)}</td><td class="${p.type === 'buy' ? 'up' : 'down'}">${p.type === 'buy' ? 'MUA' : 'BÁN'}</td><td class="num">${f2(p.volume)}</td><td class="num">${f2(p.open)}</td><td class="num">${p.sl ? f2(p.sl) : '—'}</td><td class="num">${p.tp ? f2(p.tp) : '—'}</td><td class="num ${mcls(p.profit)}"><b>${money(p.profit, cur)}</b></td></tr>`).join('')}
+      </tbody></table></div>` : '<div class="empty">Không có lệnh đang mở.</div>'}
+    ${td.deals.length ? `<div class="mt5-sub">Đã đóng hôm nay (${td.deals.length})</div><div class="tbl-wrap"><table class="mt5-tbl"><tbody>
+      ${td.deals.slice().reverse().map((x) => `<tr><td class="num">${hhmm(x.time)}</td><td>${escH(x.symbol)}</td><td class="${x.type === 'buy' ? 'up' : 'down'}">${x.type === 'buy' ? 'MUA' : 'BÁN'}</td><td class="num">${f2(x.volume)}</td><td class="num">${f2(x.price)}</td><td class="num ${mcls(x.profit)}">${money(x.profit, cur)}</td></tr>`).join('')}
+      </tbody></table></div>` : ''}
+    ${indHtml}
+    <p class="note">Số liệu đọc trực tiếp từ MT5 trên VPS, chỉ hiện trong trình duyệt đã nhập chuỗi kết nối. Lệnh vàng được vẽ lên biểu đồ (đã bù chênh giá giữa sàn và biểu đồ).</p>
+    <button class="ghost" type="button" id="mt5-off">Ngắt kết nối</button></div>`;
+}
+// Vẽ lệnh vàng đang mở lên biểu đồ; bù chênh lệch giữa giá sàn MT5 và giá biểu đồ để đường nằm đúng chỗ so với nến
+function mt5Lines() {
+  MT5.lines.forEach((pl) => candles.removePriceLine(pl)); MT5.lines = [];
+  const d = MT5.data; if (!d || !d.tick || !isGold() || REPLAY || Date.now() - MT5.at > 30000) return;
+  const lb = DATA.M1[DATA.M1.length - 1]; if (!lb) return;
+  const off = lb.c - (d.tick.bid + d.tick.ask) / 2; const cur = d.account.currency;
+  const add = (p, color, title, style) => MT5.lines.push(candles.createPriceLine({ price: p + off, color, lineWidth: 2, lineStyle: style, axisLabelVisible: true, title }));
+  for (const p of d.positions || []) {
+    if (p.symbol !== d.symbol) continue;
+    add(p.open, p.profit >= 0 ? css('--up') : css('--down'), `MT5 ${p.type === 'buy' ? 'MUA' : 'BÁN'} ${f2(p.volume)} ${money(p.profit, cur)}`, 0);
+    if (p.sl) add(p.sl, css('--down'), 'SL MT5', 1);
+    if (p.tp) add(p.tp, css('--up'), 'TP MT5', 1);
+  }
+}
+function bindMT5() {
+  $('#mt5-box').addEventListener('click', (e) => {
+    if (e.target.id === 'mt5-go') {
+      const c = mt5Parse($('#mt5-conn').value);
+      if (!c) { alert('Chuỗi kết nối không đúng dạng. Cần dạng https://….trycloudflare.com#mã (copy nguyên dòng cầu nối in ra).'); return; }
+      MT5.url = c.url; MT5.key = c.key; MT5.data = null; MT5.err = ''; store.set('tv-mt5', `${c.url}#${c.key}`); renderMT5(); mt5Start();
+    }
+    if (e.target.id === 'mt5-off') { MT5.url = ''; MT5.key = ''; MT5.data = null; store.set('tv-mt5', ''); clearInterval(MT5.timer); renderMT5(); mt5Lines(); }
+  });
+  $('#mt5-box').addEventListener('keydown', (e) => { if (e.target.id === 'mt5-conn' && e.key === 'Enter') $('#mt5-go').click(); });
+  $('#mt5-chip').addEventListener('click', () => { const b = [...$$('[data-v="ea"]')].find((x) => x.offsetParent); if (b) b.click(); });
+  document.addEventListener('visibilitychange', () => { if (!document.hidden) mt5Poll(); });
+  mt5Load(); renderMT5(); mt5Start();
 }
 
 // ================================================================ KHUNG GIAO DIỆN (giai đoạn 4): danh mục, xem lại, sáng/tối, toàn màn hình
@@ -1749,6 +1863,7 @@ async function boot() {
   setData(true);
   renderMulti();
   renderEa();
+  bindMT5();
   renderNoti();
   show('chart');
   setSrcText();

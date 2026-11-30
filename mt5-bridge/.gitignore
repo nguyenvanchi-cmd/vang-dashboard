@@ -1,0 +1,4 @@
+# Chứa mã khóa riêng, không bao giờ đưa lên GitHub
+config.json
+chuoi_ket_noi.txt
+cloudflared.exe
