@@ -167,3 +167,13 @@ date,time,brand,product,buy,sell,source
 2026-12-01,09:05,Phú Quý,Nhẫn 9999,130.0,134.0,Claude (Sáng 1/12 (5h))
 2026-12-01,09:05,SJC,Miếng SJC,131.2,135.7,Claude (Sáng 1/12 (8h30))
 2026-12-01,09:05,SJC,Nhẫn 9999,131.0,135.5,Claude (Sáng 1/12 (8h30))
+2026-12-02,06:55,Bảo Tín Minh Châu,Miếng SJC,129.5,135.3,Claude (Chốt ngày 01/12)
+2026-12-02,06:55,Bảo Tín Minh Châu,Nhẫn 9999,129.5,134.5,Claude (Chốt ngày 01/12)
+2026-12-02,06:55,DOJI,Miếng SJC,130.8,135.3,Claude (Chốt ngày 01/12)
+2026-12-02,06:55,DOJI,Nhẫn 9999,129.2,134.2,Claude (Chốt ngày 01/12)
+2026-12-02,10:07,PNJ,Miếng SJC,130.0,134.5,pnj.com.vn
+2026-12-02,10:07,PNJ,Nhẫn 9999,124.8,131.0,pnj.com.vn
+2026-12-02,06:55,Phú Quý,Miếng SJC,129.5,135.2,Claude (Chốt ngày 01/12)
+2026-12-02,06:55,Phú Quý,Nhẫn 9999,129.5,133.5,Claude (Chốt ngày 01/12)
+2026-12-02,06:55,SJC,Miếng SJC,130.8,135.3,Claude (Chốt ngày 01/12)
+2026-12-02,06:55,SJC,Nhẫn 9999,130.6,135.1,Claude (Chốt ngày 01/12)
