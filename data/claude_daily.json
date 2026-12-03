@@ -1,74 +1,74 @@
 {
-  "ngay": "2026-12-02",
-  "cap_nhat": "06:55 thứ Tư 02/12/2026",
-  "xu_huong": "Giảm",
+  "ngay": "2026-12-03",
+  "cap_nhat": "06:55 thứ Năm 03/12/2026",
+  "xu_huong": "Đi ngang",
   "tin_cay": "Trung bình",
-  "tom_tat": "Xu hướng ngày Giảm (tin cậy Trung bình): vàng nén sát hỗ trợ 3.596–3.598, dưới EMA 200 ở mọi khung, sau khi JOLTS và ISM Mỹ mạnh đẩy lợi suất 10 năm lên 5,05%. Người tích lũy chưa mua đuổi; chỉ cân nhắc Mua nền phần nhỏ ở 3.558–3.566 khi khung 1h có nến đảo chiều, và chờ bảng lương Mỹ thứ Sáu 04/12.",
-  "xau_usd": 3606.145,
-  "xau_doi_pct": -0.57,
+  "tom_tat": "Xu hướng ngày Đi ngang (tin cậy Trung bình): sau nến D 02/12 tăng 1,52% (nhấn chìm tăng, MACD khung D cắt lên), sáng nay giá lùi về khoảng 3.646, khung 15m dao động 3.636–3.670 trên EMA 200 dốc lên. Người tích lũy không mua đuổi; Mua nền phần nhỏ ở 3.605–3.625 khi khung 1h có nến đảo chiều, Mua xác nhận khi nến 4h đóng trên 3.680; chờ bảng lương Mỹ 20h30 thứ Sáu 04/12.",
+  "xau_usd": 3660.96,
+  "xau_doi_pct": 1.52,
   "usd_vnd": 26170,
-  "sjc_mua": 130.8,
-  "sjc_ban": 135.3,
+  "sjc_mua": 130.4,
+  "sjc_ban": 134.9,
   "da_khung": [
     {
       "khung": "D",
       "thu_tu": 1,
-      "xu_huong": "Giảm (đỉnh hồi thấp dần 3.704,5 → 3.677,6)",
+      "xu_huong": "Giảm (khung lớn), nhịp hồi đi ngang 3.571–3.704",
       "gia_vs_ema": "Dưới xa",
-      "ema": 4173.35,
-      "macd": -123.71,
-      "macd_mo_ta": "Dưới 0 và dưới đường trung bình (-121,58); histogram co lại 5 phiên đã đóng liền (-37,24 → -6,07), nến đang chạy co tiếp về -2,13, sắp cắt lên",
-      "ho_tro": "3.596–3.598; 3.558–3.566; 3.426,8",
-      "khang_cu": "3.677,6–3.704,5; 3.788; 3.850",
-      "ghi_chu": "Nến 01/12 bóng trên 49 USD, đóng gần đáy phiên; giá đóng cửa thấp hơn EMA 200 13,6%. Chưa có phân kỳ dương ở khung D."
+      "ema": 4168.73,
+      "macd": -111.93,
+      "macd_mo_ta": "Dưới 0 nhưng trên đường trung bình (-118,86), histogram +6,93 (tính cả nến đang chạy). Nến 02/12 đã đóng: histogram chuyển dương +1,82, MACD cắt lên",
+      "ho_tro": "3.597–3.598; 3.571; 3.565,6; 3.426,8",
+      "khang_cu": "3.678–3.680; 3.702–3.704; 3.787,8; 3.850",
+      "ghi_chu": "Nến 02/12 nhấn chìm tăng (thân 55,8 USD). EMA 200 dốc xuống 58,9 USD sau 10 phiên; giá đóng cửa thấp hơn EMA 12,2%. Chưa có phân kỳ dương ở đáy"
     },
     {
       "khung": "4h",
       "thu_tu": 2,
-      "xu_huong": "Đi ngang, nghiêng giảm",
+      "xu_huong": "Đi ngang, nghiêng hồi",
       "gia_vs_ema": "Dưới xa",
-      "ema": 3860.73,
-      "macd": -0.63,
-      "macd_mo_ta": "Vừa xuống dưới 0 và cắt xuống đường trung bình (3,29); histogram -3,92, âm 3 nến liền",
-      "ho_tro": "3.587,4; 3.558–3.566; 3.532,9",
-      "khang_cu": "3.620; 3.654–3.661; 3.677,6",
-      "ghi_chu": "Biên độ 3.587–3.678 trong 2 ngày; đỉnh thấp dần 3.704,5 → 3.677,6, nhịp hồi từ 3.426,8 suy yếu."
+      "ema": 3847.84,
+      "macd": 6.96,
+      "macd_mo_ta": "Trên 0 và trên đường trung bình (3,50), histogram +3,46; cắt lên từ nến 17h ngày 02/12, nến đang chạy co nhẹ từ 3,63",
+      "ho_tro": "3.636–3.639; 3.597–3.603; 3.571",
+      "khang_cu": "3.661; 3.678–3.680; 3.702–3.704",
+      "ghi_chu": "Biên 3.571–3.704 ba ngày; đỉnh 3.677,6 và 3.679,9 ngang nhau. EMA 200 dốc xuống, cách giá khoảng 200 USD"
     },
     {
       "khung": "1h",
       "thu_tu": 3,
-      "xu_huong": "Giảm",
-      "gia_vs_ema": "Dưới",
-      "ema": 3654.39,
-      "macd": -9.27,
-      "macd_mo_ta": "Dưới 0 và dưới đường trung bình (-5,45); histogram -3,82",
-      "ho_tro": "3.596–3.598; 3.587,4; 3.565,6",
-      "khang_cu": "3.620,2; 3.654–3.656; 3.677,6",
-      "ghi_chu": "Sau JOLTS và ISM lúc 22h tối 01/12, nến 1h rơi khoảng 46 USD. Đỉnh thấp dần 3.677,6 → 3.620,2 → 3.610,2. Chưa có phân kỳ dương."
+      "xu_huong": "Tăng, yếu dần",
+      "gia_vs_ema": "Quanh",
+      "ema": 3649.52,
+      "macd": 10.46,
+      "macd_mo_ta": "Trên 0 và trên đường trung bình (8,34), histogram +2,12, co lại 8 nến liền từ 7,55",
+      "ho_tro": "3.636–3.639; 3.620–3.625; 3.605",
+      "khang_cu": "3.662–3.670; 3.678–3.680",
+      "ghi_chu": "Đáy cao dần 3.571,0 → 3.636,5. Hết hơi: đỉnh đôi 3.677,6 (MACD 4,37) và 3.679,9 (MACD 4,26), sau đó đỉnh thấp hơn 3.669,8"
     },
     {
       "khung": "15m",
       "thu_tu": 4,
-      "xu_huong": "Giảm",
-      "gia_vs_ema": "Dưới",
-      "ema": 3628.35,
-      "macd": -5.13,
-      "macd_mo_ta": "Dưới 0, vừa cắt xuống đường trung bình (-4,92) lúc 6h30; histogram -0,21",
-      "ho_tro": "3.596–3.598; 3.587,4; 3.565,6",
-      "khang_cu": "3.610–3.614; 3.620,2; 3.628",
-      "ghi_chu": "Tam giác giảm: đỉnh thấp dần, đáy đi ngang 3.596–3.597. Hết hơi: phân kỳ dương, đáy 3.597,2 có MACD -4,89, cao hơn nhiều -12,58 ở đáy 3.596,0."
+      "xu_huong": "Đi ngang, nghiêng tăng",
+      "gia_vs_ema": "Trên",
+      "ema": 3632.14,
+      "macd": 1.2,
+      "macd_mo_ta": "Trên 0 nhưng dưới đường trung bình (3,62), cắt xuống từ 4h00; histogram -2,42, âm 8 nến liền và mở rộng",
+      "ho_tro": "3.632–3.639; 3.620–3.625; 3.605–3.613",
+      "khang_cu": "3.654; 3.657–3.662; 3.670; 3.680",
+      "ghi_chu": "Đáy cao dần 3.621,0 → 3.638,8; đỉnh thấp dần 3.679,9 → 3.669,8; sáng nay thủng đáy 3.657,1. EMA 200 dốc lên. Chưa có phân kỳ"
     },
     {
       "khung": "1m",
       "thu_tu": 5,
-      "xu_huong": "Giảm nhẹ, sát đáy",
+      "xu_huong": "Giảm",
       "gia_vs_ema": "Dưới",
-      "ema": 3607.88,
-      "macd": -1.57,
-      "macd_mo_ta": "Dưới 0 và dưới đường trung bình (-1,40); histogram -0,17",
-      "ho_tro": "3.597,2",
-      "khang_cu": "3.604,9; 3.610,2",
-      "ghi_chu": "Đỉnh 3.610,2 lúc 6h12 bị bán, giá trượt dần về 3.597–3.600."
+      "ema": 3657.8,
+      "macd": -1.95,
+      "macd_mo_ta": "Dưới 0 và dưới đường trung bình (-1,71), histogram -0,23",
+      "ho_tro": "3.645,8; 3.639",
+      "khang_cu": "3.654,5; 3.657–3.661",
+      "ghi_chu": "Rơi từ 3.661,4 (6h08) xuống 3.646,8 (6h35), hồi 3.654,5 rồi lại xuống 3.645,8 (6h48)"
     }
   ],
   "ba_tang": [
@@ -77,21 +77,21 @@
       "tang": "Gốc",
       "huong": "Lên (đang bị thử thách)",
       "trang_thai": "Chín",
-      "ly_do": "Ngân hàng trung ương vẫn mua ròng (321 tấn quý 3/2026) và quỹ ETF vàng toàn cầu vào ròng khoảng 2,7 tỷ USD tháng 10 (Hội đồng Vàng Thế giới), nhưng giá đóng cửa 01/12 thấp hơn EMA 200 khung D tới 13,6%."
+      "ly_do": "Quỹ ETF vàng toàn cầu vào ròng 2,7 tỷ USD tháng 10, lượng nắm giữ kỷ lục 4.275 tấn (Hội đồng Vàng Thế giới), ngân hàng trung ương vẫn mua; nhưng vàng giảm tháng thứ ba liên tiếp và giá đóng cửa 02/12 thấp hơn EMA 200 khung D 12,2%."
     },
     {
       "ma": "than",
       "tang": "Thân",
       "huong": "Xuống",
       "trang_thai": "Chín",
-      "ly_do": "Fed gần như chắc chắn tăng lãi ngày 9/12 (FedWatch khoảng 94% cho 0,25 điểm theo FinScans); lợi suất Mỹ 10 năm vượt 5% (5,05%), chỉ số USD quanh 104,7, USD/JPY trên 160."
+      "ly_do": "Fed gần như chắc chắn tăng lãi ngày 9/12 (khoảng 91,5% cho 0,25 điểm theo Kitco); lợi suất Mỹ 10 năm khoảng 5,06%, chỉ số USD quanh 104,8, USD/JPY trên 160."
     },
     {
       "ma": "ngon",
       "tang": "Ngọn",
-      "huong": "Xuống (nén sát hỗ trợ 3.596–3.598, tin cậy Trung bình)",
+      "huong": "Đi ngang (nghiêng hồi, biên 3.636–3.670 khung 15m)",
       "trang_thai": "Mầm",
-      "ly_do": "Nến D 01/12 bị bán từ 3.677,6 (đỉnh hồi thấp dần) và đóng 3.606,1; khung 15m và 1h đỉnh thấp dần. Cần nến 4h đóng dưới 3.587,4 mới thành Chín; khung 15m đang có phân kỳ dương ở đáy 3.596–3.597."
+      "ly_do": "Nến D 02/12 nhấn chìm tăng và MACD khung D cắt lên sau số ADP yếu, nhưng đỉnh đôi 3.678–3.680 chưa vượt và khung 1h hết đà. Cần nến 4h đóng trên 3.680 mới thành Chín cho nhịp hồi lên 3.702–3.704."
     }
   ],
   "gia_trong_nuoc": [
@@ -99,93 +99,84 @@
       "ma": "sjc_mieng",
       "thuong_hieu": "SJC",
       "loai": "Miếng SJC",
-      "mua": 130.8,
-      "ban": 135.3,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 130.4,
+      "ban": 134.9,
+      "thoi_diem": "Sáng 3/12 (5h)"
     },
     {
       "ma": "doji_mieng",
       "thuong_hieu": "DOJI",
       "loai": "Miếng SJC",
-      "mua": 130.8,
-      "ban": 135.3,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 130.4,
+      "ban": 134.9,
+      "thoi_diem": "Tối 2/12 (18h12)"
     },
     {
       "ma": "pnj_mieng",
       "thuong_hieu": "PNJ",
       "loai": "Miếng SJC",
-      "mua": 130.8,
-      "ban": 135.3,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 130.4,
+      "ban": 134.9,
+      "thoi_diem": "Sáng 3/12 (5h)"
     },
     {
       "ma": "btmc_mieng",
       "thuong_hieu": "Bảo Tín Minh Châu",
       "loai": "Miếng SJC",
-      "mua": 129.5,
-      "ban": 135.3,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 129.2,
+      "ban": 134.9,
+      "thoi_diem": "Sáng 3/12 (5h)"
     },
     {
       "ma": "phuquy_mieng",
       "thuong_hieu": "Phú Quý",
       "loai": "Miếng SJC",
-      "mua": 129.5,
-      "ban": 135.2,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 129.4,
+      "ban": 134.9,
+      "thoi_diem": "Sáng 3/12 (5h)"
     },
     {
       "ma": "sjc_nhan",
       "thuong_hieu": "SJC",
       "loai": "Nhẫn 9999",
-      "mua": 130.6,
-      "ban": 135.1,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 130.2,
+      "ban": 134.7,
+      "thoi_diem": "Sáng 3/12 (5h)"
     },
     {
       "ma": "btmc_nhan",
       "thuong_hieu": "Bảo Tín Minh Châu",
       "loai": "Nhẫn 9999",
-      "mua": 129.5,
-      "ban": 134.5,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 129.2,
+      "ban": 134.2,
+      "thoi_diem": "Sáng 3/12 (5h)"
     },
     {
       "ma": "doji_nhan",
       "thuong_hieu": "DOJI",
       "loai": "Nhẫn 9999",
-      "mua": 129.2,
-      "ban": 134.2,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 129.0,
+      "ban": 134.0,
+      "thoi_diem": "Sáng 3/12 (5h)"
     },
     {
       "ma": "phuquy_nhan",
       "thuong_hieu": "Phú Quý",
       "loai": "Nhẫn 9999",
-      "mua": 129.5,
-      "ban": 133.5,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 129.4,
+      "ban": 133.4,
+      "thoi_diem": "Sáng 3/12 (5h)"
     },
     {
       "ma": "pnj_nhan",
       "thuong_hieu": "PNJ",
       "loai": "Nhẫn 9999",
-      "mua": 125.4,
-      "ban": 131.6,
-      "thoi_diem": "Chốt ngày 01/12"
+      "mua": 124.8,
+      "ban": 131.0,
+      "thoi_diem": "Sáng 3/12 (5h)"
     }
   ],
   "lich_tin": [
-    {
-      "ma": "adp_thang11",
-      "ngay": "2026-12-02",
-      "thu": "Thứ Tư 02/12",
-      "gio_vn": "20:15",
-      "su_kien": "ADP việc làm khu vực tư nhân tháng 11",
-      "muc_do": 2,
-      "ghi_chu": "Dự báo 80 nghìn (Trading Economics, xem ngày 01/12); giờ theo thông lệ"
-    },
     {
       "ma": "tro_cap_that_nghiep_0312",
       "ngay": "2026-12-03",
@@ -193,7 +184,7 @@
       "gio_vn": "20:30",
       "su_kien": "Đơn xin trợ cấp thất nghiệp lần đầu",
       "muc_do": 2,
-      "ghi_chu": "Giờ theo thông lệ"
+      "ghi_chu": "8h30 giờ New York, theo Kitco"
     },
     {
       "ma": "ism_dich_vu_thang11",
@@ -202,7 +193,7 @@
       "gio_vn": "22:00",
       "su_kien": "ISM dịch vụ tháng 11",
       "muc_do": 2,
-      "ghi_chu": "Theo FinanceCalendar (10h00 giờ New York)"
+      "ghi_chu": "10h00 giờ New York, theo Kitco"
     },
     {
       "ma": "nfp_thang11",
@@ -218,91 +209,100 @@
       "ngay": "2026-12-10",
       "thu": "Thứ Năm 10/12",
       "gio_vn": "02:00",
-      "su_kien": "Fed công bố quyết định lãi suất (kỳ họp 8–9/12)",
+      "su_kien": "Fed công bố quyết định lãi suất (kỳ họp 8–9/12), họp báo ngay sau đó",
       "muc_do": 3,
-      "ghi_chu": "FedWatch khoảng 94% cho mức tăng 0,25 điểm (FinScans 01/12)"
+      "ghi_chu": "Khoảng 91,5% khả năng tăng 0,25 điểm (Kitco 02/12)"
+    },
+    {
+      "ma": "cpi_thang11",
+      "ngay": "2026-12-10",
+      "thu": "Thứ Năm 10/12",
+      "gio_vn": "20:30",
+      "su_kien": "Chỉ số giá tiêu dùng CPI tháng 11",
+      "muc_do": 3,
+      "ghi_chu": "Theo FedRateCalc; chưa có số dự báo"
     }
   ],
   "tin_chon_loc": [
     {
-      "ma": "fed_tang_lai_thang12",
+      "ma": "fed_tang_lai_t12",
       "thu_tu": 1,
-      "tieu_de": "Thị trường gần như chắc chắn Fed tăng 0,25 điểm ở kỳ họp 8–9/12; khả năng tăng 0,5 điểm nhích lên sau số liệu việc làm mạnh",
+      "tieu_de": "Thị trường định giá khoảng 91,5% Fed tăng lãi 0,25 điểm ngày 9/12; khả năng tăng 0,5 điểm lên 11,6%",
       "tang": "Thân",
       "trang_thai": "Chín",
       "tac_dong": "Tiêu cực",
-      "nguon": "investingLive; FinScans",
-      "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+      "nguon": "Kitco; Business Recorder (Reuters)",
+      "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"
     },
     {
-      "ma": "loi_suat_10n_tren_5",
+      "ma": "adp_yeu_vang_tang",
       "thu_tu": 2,
-      "tieu_de": "Lợi suất trái phiếu Mỹ 10 năm vượt 5%, lên 5,05% trong phiên 01/12",
+      "tieu_de": "ADP tháng 11 chỉ thêm 76 nghìn việc, thấp hơn dự báo; vàng giao ngay tăng 54 USD lên khoảng 3.660 dù lợi suất đi lên",
       "tang": "Ngọn",
       "trang_thai": "Chín",
-      "tac_dong": "Tiêu cực",
-      "nguon": "investingLive",
-      "url": "https://investinglive.com/stocks/us-10-year-yield-tops-5-as-odds-of-a-50-bp-fed-hike-rise-to-11-1-european-stocks-close-higher/"
+      "tac_dong": "Tích cực",
+      "nguon": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-02/gold-prices-trading-near-session-highs-adp-says-76k-jobs-created-november"
     },
     {
-      "ma": "jolts_ism_manh",
+      "ma": "loi_suat_usd_cao",
       "thu_tu": 3,
-      "tieu_de": "JOLTS tháng 10 (7,739 triệu) và ISM sản xuất tháng 11 (55,4) đều cao hơn dự báo; vàng rơi khoảng 46 USD trong giờ ra tin",
-      "tang": "Ngọn",
+      "tieu_de": "Lợi suất Mỹ 10 năm khoảng 5,06–5,08%, chỉ số USD gần mức cao nhất 21 tháng",
+      "tang": "Thân",
       "trang_thai": "Chín",
       "tac_dong": "Tiêu cực",
-      "nguon": "investingLive; TradingView (nến 1h 22h 01/12)",
-      "url": "https://investinglive.com/news/jolts-job-openings-7-739m-vs-7-450m-estimate-higher-than-expectations/"
+      "nguon": "Wisevoter; Business Recorder (Reuters)",
+      "url": "https://wisevoter.com/world/us/2026/12/02/treasury-yields-rise-adp-november-payrolls"
     },
     {
-      "ma": "usd_manh_usdjpy_160",
+      "ma": "hormuz_thuy_loi",
       "thu_tu": 4,
-      "tieu_de": "USD mạnh, USD/JPY vượt 160, vùng Nhật từng can thiệp",
+      "tieu_de": "Iran báo thêm 1 tàu dầu trúng thủy lôi ở Hormuz ngày 02/12, sau 3 tàu hôm 01/12 (chưa kiểm chứng); dầu Brent quanh 95 USD",
       "tang": "Ngọn",
-      "trang_thai": "Chín",
-      "tac_dong": "Tiêu cực",
-      "nguon": "investingLive",
-      "url": "https://investinglive.com/news/strong-us-labour-data-gets-dollar-bulls-dreaming-of-a-payrolls-beat/"
+      "trang_thai": "Mầm",
+      "tac_dong": "Tích cực",
+      "nguon": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-02/gold-gains-54-silver-jumps-over-3-despite-rising-yields-hawkish-fed"
     },
     {
-      "ma": "hormuz_dau_tang",
+      "ma": "yen_160_can_thiep",
       "thu_tu": 5,
-      "tieu_de": "Iran nói 3 tàu chở dầu trúng thủy lôi ở Hormuz, dầu WTI tăng 4,87% lên 86,41 USD; tin chưa được xác nhận độc lập",
+      "tieu_de": "USD/JPY trên 160, Bộ trưởng Tài chính Nhật nói sẵn sàng hành động quyết liệt",
       "tang": "Ngọn",
       "trang_thai": "Mầm",
       "tac_dong": "Trung tính",
-      "nguon": "investingLive (dẫn Reuters)",
-      "url": "https://investinglive.com/commodities/wti-crude-oil-settles-at-86-41-up-4-87-can-buyers-carry-it-to-89/"
+      "nguon": "Business Recorder (Reuters)",
+      "url": "https://www.brecorder.com/news/40451700/dollar-holds-near-21-month-high-yen-faces-rising-intervention-risk"
     },
     {
-      "ma": "nhtw_mua_vang_q3",
+      "ma": "vang_giam_thang_thu_ba",
       "thu_tu": 6,
-      "tieu_de": "Ngân hàng trung ương mua 321 tấn vàng quý 3/2026, tăng 42% so với cùng kỳ (số liệu nền)",
-      "tang": "Gốc",
-      "trang_thai": "Chín",
-      "tac_dong": "Tích cực",
-      "nguon": "Kitco (dẫn Hội đồng Vàng Thế giới)",
-      "url": "https://www.kitco.com/news/article/2026-11-03/gold-demand-remains-near-record-highs-central-bank-buying-surges-42-wgc"
-    },
-    {
-      "ma": "vang_trong_nuoc_0112",
-      "thu_tu": 7,
-      "tieu_de": "Vàng trong nước giảm phiên 01/12, nhẫn PNJ mất 2,1 triệu/lượng; giá miếng vẫn cao hơn thế giới quy đổi khoảng 21,5 triệu",
-      "tang": "Ngọn",
+      "tieu_de": "Vàng giảm tháng thứ ba liên tiếp, mất 6,4% trong tháng 11",
+      "tang": "Thân",
       "trang_thai": "Chín",
       "tac_dong": "Tiêu cực",
-      "nguon": "Thời báo Tài chính Việt Nam; quy đổi theo nến D 01/12 và tỷ giá Vietcombank",
-      "url": "https://thoibaotaichinhvietnam.vn/gia-vang-hom-nay-ngay-2-12-vang-the-gioi-giam-vang-trong-nuoc-co-noi-mat-toi-2-1-trieu-dong-207827.html"
+      "nguon": "Oilprice",
+      "url": "https://oilprice.com/Metals/Commodities/Gold-Posts-a-Third-Straight-Monthly-Loss-as-a-December-Fed-Hike-Looms.html"
     },
     {
-      "ma": "lai_suat_chung_lai",
+      "ma": "sjc_giam_chenh_thu_hep",
+      "thu_tu": 7,
+      "tieu_de": "Miếng SJC chốt 02/12 giảm 0,4 triệu về 130,4/134,9; chênh với thế giới quy đổi thu hẹp còn khoảng 19,4 triệu/lượng (Claude tính theo giá đóng cửa TradingView)",
+      "tang": "Ngọn",
+      "trang_thai": "Chín",
+      "tac_dong": "Trung tính",
+      "nguon": "Báo Đà Nẵng; TradingView và phép quy đổi của Claude",
+      "url": "https://baodanang.vn/gia-vang-hom-nay-3-12-2026-vang-mieng-sjc-nhan-tron-9999-btmc-va-vang-the-gioi-3360280.html"
+    },
+    {
+      "ma": "nhnn_hoan_doi_2ty",
       "thu_tu": 8,
-      "tieu_de": "Tháng 11 chỉ 9 ngân hàng giảm lãi suất huy động (tháng 10 có 29), đà giảm lãi tiết kiệm chững lại",
+      "tieu_de": "Ngân hàng Nhà nước bổ sung hoán đổi ngoại tệ 6 tháng quy mô 2 tỷ USD để hỗ trợ thanh khoản cuối năm",
       "tang": "Thân",
       "trang_thai": "Chín",
       "tac_dong": "Trung tính",
-      "nguon": "Đọc Nhanh",
-      "url": "https://docnhanh.vn/kinh-te/lai-suat-ngan-hang-hom-nay-1-12-2026-da-giam-dang-chung-lai-tintuc1059038"
+      "nguon": "CafeF",
+      "url": "https://cafef.vn/lanh-dao-nhnn-noi-gi-ve-tinh-hinh-lai-suat-ty-gia-thanh-khoan-cuoi-nam-2026-188261202134645898.chn"
     }
   ]
 }
