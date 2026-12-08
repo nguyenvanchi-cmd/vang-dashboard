@@ -1,74 +1,74 @@
 {
-  "ngay": "2026-12-07",
-  "cap_nhat": "09:14 thứ Hai 07/12/2026",
+  "ngay": "2026-12-08",
+  "cap_nhat": "07:35 thứ Ba 08/12/2026",
   "xu_huong": "Đi ngang",
   "tin_cay": "Trung bình",
-  "tom_tat": "Sáng 07/12 vàng lên 3.823,3 rồi quay đầu về vùng 3.755–3.782; khung 15m mất cấu trúc tăng nhưng đáy 3.750–3.755 vẫn giữ. Người tích lũy chờ quyết định Fed lúc 2h sáng 10/12, không mua đuổi; Mua nền phần nhỏ ở 3.704–3.735 nếu có nến từ chối giảm, Mua tiếp sức khi nến D đóng trên 3.850.",
-  "xau_usd": 3794.59,
-  "xau_doi_pct": 1.64,
-  "usd_vnd": 26280,
-  "sjc_mua": 134.0,
-  "sjc_ban": 138.0,
+  "tom_tat": "Nến D 07/12 lưỡng lự đúng Fibonacci 50% (3.787,8); sáng 08/12 giá đi ngang trong biên 3.747–3.798 chờ quyết định Fed lúc 2h sáng 10/12. Người tích lũy không mua đuổi; Mua nền phần nhỏ ở 3.700–3.730 nếu khung 1h có nến từ chối giảm, Mua tiếp sức khi nến D đóng trên 3.850.",
+  "xau_usd": 3781.075,
+  "xau_doi_pct": -0.36,
+  "usd_vnd": 26230,
+  "sjc_mua": 133.0,
+  "sjc_ban": 137.0,
   "da_khung": [
     {
       "khung": "D",
       "thu_tu": 1,
-      "xu_huong": "Giảm (khung lớn), đang hồi",
+      "xu_huong": "Giảm (khung lớn), nhịp hồi chững lại",
       "gia_vs_ema": "Dưới xa",
-      "ema": 4161.9,
-      "macd": -76.27,
-      "macd_mo_ta": "Dưới 0 nhưng trên đường trung bình (−104,58); histogram +28,31, dương từ 02/12 và vẫn mở rộng (tính cả nến đang chạy; nến 04/12 là −88,32)",
-      "ho_tro": "3.750–3.755; 3.702,6; 3.630,7",
-      "khang_cu": "3.823,3; 3.833–3.850; 3.872,9",
-      "ghi_chu": "Giá thấp hơn EMA 200 9,5%, EMA dốc xuống. Đỉnh, đáy cao dần từ đáy 25/11; nến hôm nay vượt 3.796,8 lên 3.823,3 rồi bị đẩy lại, có bóng trên dài"
+      "ema": 4158.14,
+      "macd": -64.91,
+      "macd_mo_ta": "Dưới 0 nhưng trên đường trung bình (−96,48); histogram +31,57 vẫn mở rộng. Nến 07/12 đóng cửa: −75,24",
+      "ho_tro": "3.747,5; 3.702,6; 3.630,7",
+      "khang_cu": "3.787,8; 3.823,3; 3.850; 3.872,9",
+      "ghi_chu": "Nến 07/12 lưỡng lự tại Fibonacci 50% (3.787,8) sau 3 phiên tăng; EMA 200 dốc xuống 50,3 USD sau 10 phiên, giá thấp hơn 9,3%"
     },
     {
       "khung": "4h",
       "thu_tu": 2,
-      "xu_huong": "Tăng",
+      "xu_huong": "Tăng, đà yếu dần dưới EMA 200",
       "gia_vs_ema": "Dưới",
-      "ema": 3832.92,
-      "macd": 33.89,
-      "macd_mo_ta": "Trên 0 và trên đường trung bình (26,08); histogram +7,82, chững lại",
-      "ho_tro": "3.750–3.755; 3.704–3.715; 3.630,7",
-      "khang_cu": "3.823,3; 3.833; 3.850",
-      "ghi_chu": "Đỉnh 3.778,1 → 3.796,8 → 3.823,3, MACD vẫn xác nhận; nến 4h 5h–9h sáng nay giảm, bóng trên 37,7 USD ngay dưới EMA 200"
+      "ema": 3829.61,
+      "macd": 33.06,
+      "macd_mo_ta": "Trên 0 và trên đường trung bình (30,88); histogram +2,18, co lại từ 8,24",
+      "ho_tro": "3.747–3.750; 3.727; 3.704",
+      "khang_cu": "3.795–3.798; 3.823,3; 3.830; 3.850",
+      "ghi_chu": "Đỉnh, đáy cao dần; đỉnh 3.823,3 chưa phân kỳ. Sau đỉnh, 6 nến 4h đi ngang 3.747–3.798"
     },
     {
       "khung": "1h",
       "thu_tu": 3,
-      "xu_huong": "Tăng, đà yếu đi",
+      "xu_huong": "Đi ngang, đà tăng yếu dần",
       "gia_vs_ema": "Trên xa",
-      "ema": 3675.87,
-      "macd": 25.38,
-      "macd_mo_ta": "Trên 0 và trên đường trung bình (20,60); histogram +4,78, co lại 3 nến liền",
-      "ho_tro": "3.754,6; 3.733; 3.704–3.715",
-      "khang_cu": "3.782; 3.797–3.800; 3.823,3",
-      "ghi_chu": "Đỉnh 3.823,3 có MACD 28,61 cao hơn đỉnh 3.778,1 (26,48), chưa phân kỳ nhưng histogram sắp về 0"
+      "ema": 3693.42,
+      "macd": 7.27,
+      "macd_mo_ta": "Trên 0 nhưng dưới đường trung bình (8,26); histogram −0,99",
+      "ho_tro": "3.747,5; 3.727; 3.704",
+      "khang_cu": "3.783–3.784; 3.795–3.798; 3.823,3",
+      "ghi_chu": "Hết hơi: đỉnh thấp dần 3.823,3 → 3.797,8 → 3.795,4, MACD tại đỉnh 28,61 → 18,71 → khoảng 7,7"
     },
     {
       "khung": "15m",
       "thu_tu": 4,
       "xu_huong": "Đi ngang",
       "gia_vs_ema": "Trên",
-      "ema": 3712.45,
-      "macd": 1.57,
-      "macd_mo_ta": "Trên 0 nhưng dưới đường trung bình (8,43) từ nến 7h30; histogram −6,86, co lại từ −7,71",
-      "ho_tro": "3.750–3.757; 3.727; 3.712",
-      "khang_cu": "3.777–3.782; 3.789–3.797; 3.823,3",
-      "ghi_chu": "Hết hơi: đỉnh 3.823,3 có MACD 18,51, thấp hơn hai đỉnh trước (26,67; 22,93). Phá đáy 3.778,6, đỉnh thấp dần nhưng đáy 3.754,6–3.757,1 giữ ba lần: nghiêng giảm"
+      "ema": 3745.38,
+      "macd": 3.72,
+      "macd_mo_ta": "Trên 0 nhưng vừa cắt xuống đường trung bình (4,45) ở nến 7h30; histogram −0,73",
+      "ho_tro": "3.769–3.774; 3.747,5–3.750; 3.745",
+      "khang_cu": "3.781–3.784; 3.795–3.798; 3.823,3",
+      "ghi_chu": "Biên ngang 3.747–3.798 từ 8h52 sáng 07/12; đỉnh 3.795,4 chưa phân kỳ âm; nến 7h30 thủng đáy 3.773,7"
     },
     {
       "khung": "1m",
       "thu_tu": 5,
-      "xu_huong": "Đi ngang",
+      "xu_huong": "Giảm nhẹ (nhịp ngắn)",
       "gia_vs_ema": "Dưới",
-      "ema": 3784.29,
-      "macd": 1.0,
-      "macd_mo_ta": "Sát 0, dưới đường trung bình (1,58); histogram −0,58",
-      "ho_tro": "3.767–3.768; 3.754,6",
-      "khang_cu": "3.777,4; 3.784",
-      "ghi_chu": "Hồi từ 3.754,6 lên 3.777,4 lúc 9h13 rồi lùi về 3.768"
+      "ema": 3778.29,
+      "macd": -2.52,
+      "macd_mo_ta": "Dưới 0 và dưới đường trung bình (−1,84); histogram −0,68",
+      "ho_tro": "3.769–3.770; 3.747,5",
+      "khang_cu": "3.775,7–3.778; 3.783,8",
+      "ghi_chu": "Đỉnh thấp dần 3.795,4 → 3.783,8 → 3.781,0; đáy mới 3.770,0 lúc 7h37"
     }
   ],
   "ba_tang": [
@@ -77,21 +77,21 @@
       "tang": "Gốc",
       "huong": "Lên (đang bị thử thách)",
       "trang_thai": "Chín",
-      "ly_do": "Quỹ ETF vàng toàn cầu vào ròng tháng 10, nắm giữ kỷ lục 4.275 tấn (Hội đồng Vàng Thế giới); nhưng giá vẫn thấp hơn EMA 200 khung D 9,5% và EMA còn dốc xuống."
+      "ly_do": "Quỹ ETF vàng toàn cầu vẫn vào ròng tháng 10, nắm giữ kỷ lục (Hội đồng Vàng Thế giới; số tháng 11 chưa có); nhưng giá thấp hơn EMA 200 khung D 9,3% và EMA còn dốc xuống."
     },
     {
       "ma": "than",
       "tang": "Thân",
-      "huong": "Xuống (lực cản bớt căng)",
+      "huong": "Xuống (chờ Fed 10/12)",
       "trang_thai": "Chín",
-      "ly_do": "Fed gần như chắc chắn tăng lãi 0,25 điểm ngày 9/12 (2h sáng 10/12 giờ Việt Nam); lợi suất Mỹ 10 năm sát 5%, USD tăng tuần thứ sáu. Việc làm tháng 11 giảm 6 nghìn là dấu hiệu Fed có thể chậm lại sau kỳ này."
+      "ly_do": "Fed gần như chắc chắn tăng lãi 0,25 điểm ngày 9/12 (FedWatch 94,6%; 2h sáng 10/12 giờ Việt Nam); lợi suất Mỹ 10 năm quanh 5%. Việc làm tháng 11 giảm và dầu rẻ đi là lý do để Fed chậm lại sau kỳ này."
     },
     {
       "ma": "ngon",
       "tang": "Ngọn",
-      "huong": "Đi ngang (sau cú quay đầu ở 3.823)",
+      "huong": "Đi ngang (biên 3.747–3.798)",
       "trang_thai": "Mầm",
-      "ly_do": "Sáng 07/12 giá lên 3.823,3 rồi quay đầu về 3.754,6; khung 15m phân kỳ âm và mất cấu trúc tăng, nhưng khung 4h vẫn tăng. Hỗ trợ 3.750–3.755, kháng cự 3.823–3.850 trước giờ Fed."
+      "ly_do": "Nến D 07/12 lưỡng lự tại Fibonacci 50% (3.787,8), cổ phiếu Mỹ bị bán kéo vàng khỏi 3.800. Khung 15m đi ngang 3.747–3.798, khung 1h đà tăng yếu dần; khung 4h vẫn đỉnh, đáy cao dần."
     }
   ],
   "gia_trong_nuoc": [
@@ -99,83 +99,82 @@
       "ma": "sjc_mieng",
       "thuong_hieu": "SJC",
       "loai": "Miếng SJC",
-      "mua": 134.0,
-      "ban": 138.0,
-      "thoi_diem": "Sáng 07/12 (5h)"
+      "mua": 133.0,
+      "ban": 137.0,
+      "thoi_diem": "Sáng 08/12 (5h)"
     },
     {
       "ma": "pnj_mieng",
       "thuong_hieu": "PNJ",
       "loai": "Miếng SJC",
-      "mua": 134.0,
-      "ban": 138.0,
-      "thoi_diem": "Sáng 07/12 (5h)"
+      "mua": 133.0,
+      "ban": 137.0,
+      "thoi_diem": "Sáng 08/12 (5h)"
+    },
+    {
+      "ma": "btmc_mieng",
+      "thuong_hieu": "Bảo Tín Minh Châu",
+      "loai": "Miếng SJC",
+      "mua": 133.0,
+      "ban": 137.0,
+      "thoi_diem": "Sáng 08/12 (5h)"
     },
     {
       "ma": "phuquy_mieng",
       "thuong_hieu": "Phú Quý",
       "loai": "Miếng SJC",
-      "mua": 132.5,
-      "ban": 138.0,
-      "thoi_diem": "Sáng 07/12 (5h)"
+      "mua": 132.0,
+      "ban": 137.0,
+      "thoi_diem": "Sáng 08/12 (5h)"
     },
     {
       "ma": "sjc_nhan",
       "thuong_hieu": "SJC",
       "loai": "Nhẫn 9999",
-      "mua": 133.8,
-      "ban": 137.8,
-      "thoi_diem": "Sáng 07/12 (5h)"
+      "mua": 132.8,
+      "ban": 136.8,
+      "thoi_diem": "Sáng 08/12 (5h)"
     },
     {
       "ma": "doji_nhan",
       "thuong_hieu": "DOJI",
       "loai": "Nhẫn 9999",
-      "mua": 133.0,
-      "ban": 138.0,
-      "thoi_diem": "Sáng 07/12 (5h)"
+      "mua": 132.5,
+      "ban": 137.0,
+      "thoi_diem": "Sáng 08/12 (5h)"
     },
     {
       "ma": "btmc_nhan",
       "thuong_hieu": "Bảo Tín Minh Châu",
       "loai": "Nhẫn 9999",
-      "mua": 133.5,
-      "ban": 138.0,
-      "thoi_diem": "Sáng 07/12 (5h)"
+      "mua": 133.0,
+      "ban": 137.5,
+      "thoi_diem": "Sáng 08/12 (5h)"
     },
     {
       "ma": "phuquy_nhan",
       "thuong_hieu": "Phú Quý",
       "loai": "Nhẫn 9999",
-      "mua": 132.5,
-      "ban": 136.5,
-      "thoi_diem": "Sáng 07/12 (5h)"
+      "mua": 132.0,
+      "ban": 136.0,
+      "thoi_diem": "Sáng 08/12 (5h)"
     },
     {
       "ma": "pnj_nhan",
       "thuong_hieu": "PNJ",
       "loai": "Nhẫn 9999",
       "mua": 129.0,
-      "ban": 135.0,
-      "thoi_diem": "Sáng 07/12 (5h)"
+      "ban": 133.6,
+      "thoi_diem": "Sáng 08/12 (5h)"
     }
   ],
   "lich_tin": [
     {
-      "ma": "gdp_eu_nhat_q3",
-      "ngay": "2026-12-07",
-      "thu": "Thứ Hai 07/12",
-      "gio_vn": "Cả ngày",
-      "su_kien": "GDP quý 3 khu vực đồng euro (lần 3) và Nhật Bản (lần 2)",
-      "muc_do": 1,
-      "ghi_chu": "Nguồn không ghi giờ"
-    },
-    {
-      "ma": "rba_thuong_mai",
+      "ma": "fed_hop_thuong_mai",
       "ngay": "2026-12-08",
       "thu": "Thứ Ba 08/12",
       "gio_vn": "Cả ngày",
-      "su_kien": "Ngân hàng Trung ương Úc công bố lãi suất; cán cân thương mại Mỹ (tháng 10) và Trung Quốc (tháng 11); Fed bắt đầu họp hai ngày",
+      "su_kien": "Fed bắt đầu họp hai ngày; Mỹ công bố cán cân thương mại và năng suất lao động; Úc công bố lãi suất; cán cân thương mại Trung Quốc",
       "muc_do": 2,
       "ghi_chu": "Nguồn không ghi giờ"
     },
@@ -195,7 +194,7 @@
       "gio_vn": "02:00",
       "su_kien": "Kỳ họp Fed 8–9/12: công bố quyết định lãi suất và dự báo kinh tế",
       "muc_do": 3,
-      "ghi_chu": "14h ngày 9/12 giờ New York; họp báo khoảng 02:30. Thị trường định giá tăng 0,25 điểm. Kỳ họp sau: 26–27/01/2027"
+      "ghi_chu": "14h ngày 9/12 giờ New York; họp báo khoảng 02:30. FedWatch 94,6% tăng 0,25 điểm. Kỳ họp sau: 26–27/01/2027"
     },
     {
       "ma": "cpi_my_t11",
@@ -204,16 +203,25 @@
       "gio_vn": "20:30",
       "su_kien": "CPI Mỹ tháng 11",
       "muc_do": 3,
-      "ghi_chu": "Giờ phát hành thông lệ (8h30 New York); chưa có dự báo đồng thuận"
+      "ghi_chu": "8h30 giờ New York (FedRateCalc)"
     },
     {
-      "ma": "tro_cap_snb",
+      "ma": "tro_cap_that_nghiep",
       "ngay": "2026-12-10",
       "thu": "Thứ Năm 10/12",
       "gio_vn": "20:30",
-      "su_kien": "Đơn xin trợ cấp thất nghiệp Mỹ; Ngân hàng Quốc gia Thụy Sĩ công bố lãi suất",
+      "su_kien": "Đơn xin trợ cấp thất nghiệp hằng tuần của Mỹ",
       "muc_do": 2,
-      "ghi_chu": "Giờ trợ cấp thất nghiệp theo thông lệ"
+      "ghi_chu": "Giờ phát hành theo thông lệ (8h30 New York)"
+    },
+    {
+      "ma": "snb_lai_suat",
+      "ngay": "2026-12-10",
+      "thu": "Thứ Năm 10/12",
+      "gio_vn": "Cả ngày",
+      "su_kien": "Ngân hàng Quốc gia Thụy Sĩ công bố lãi suất",
+      "muc_do": 1,
+      "ghi_chu": "Nguồn không ghi giờ"
     },
     {
       "ma": "han_ngan_sach_my",
@@ -222,89 +230,98 @@
       "gio_vn": "Cả ngày",
       "su_kien": "Hạn chót ngân sách chính phủ Mỹ; GDP Anh tháng 10",
       "muc_do": 2,
-      "ghi_chu": "Không có thỏa thuận thì chính phủ Mỹ có thể đóng cửa"
+      "ghi_chu": "Không có thỏa thuận thì chính phủ Mỹ có thể đóng cửa; tranh cãi về chiến sự Iran"
+    },
+    {
+      "ma": "ppi_my_t11",
+      "ngay": "2026-12-15",
+      "thu": "Thứ Ba 15/12",
+      "gio_vn": "20:30",
+      "su_kien": "PPI Mỹ tháng 11",
+      "muc_do": 2,
+      "ghi_chu": "8h30 giờ New York (FedRateCalc)"
     }
   ],
   "tin_chon_loc": [
     {
-      "ma": "nfp_thang11_giam",
+      "ma": "fed_tang_lai_12",
       "thu_tu": 1,
-      "tieu_de": "Việc làm Mỹ tháng 11 giảm 6 nghìn, trái dự báo tăng khoảng 86–90 nghìn; thất nghiệp 4,0%",
-      "tang": "Ngọn",
+      "tieu_de": "Fed gần như chắc chắn tăng lãi 0,25 điểm ở kỳ họp 8–9/12: FedWatch 94,6%, thị trường tương lai khoảng 97%",
+      "tang": "Thân",
       "trang_thai": "Chín",
-      "tac_dong": "Tích cực",
-      "nguon": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+      "tac_dong": "Tiêu cực",
+      "nguon": "CME Group, Kitco",
+      "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html"
     },
     {
-      "ma": "fed_tang_lai_9_12",
+      "ma": "chung_khoan_my_ban",
       "thu_tu": 2,
-      "tieu_de": "Thị trường vẫn gần như chắc chắn Fed tăng lãi 0,25 điểm ngày 9/12 dù số việc làm yếu",
-      "tang": "Thân",
-      "trang_thai": "Chín",
-      "tac_dong": "Tiêu cực",
-      "nguon": "Kitco (Reuters)",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
-    },
-    {
-      "ma": "usd_tuan_tang_thu_6",
-      "thu_tu": 3,
-      "tieu_de": "USD tăng tuần thứ sáu liên tiếp, chuỗi dài nhất khoảng hai năm, dù lùi nhẹ sau số việc làm",
+      "tieu_de": "Cổ phiếu Mỹ bị bán mạnh phiên 07/12 (S&P 500 −1,02%, Nasdaq −1,49%), vàng bị bán theo, rơi khỏi 3.800 USD",
       "tang": "Ngọn",
       "trang_thai": "Chín",
       "tac_dong": "Tiêu cực",
-      "nguon": "Kitco (Reuters)",
-      "url": "https://www.kitco.com/news/off-the-wire/2026-12-04/dollar-drops-after-jobs-report-still-week"
+      "nguon": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm"
     },
     {
-      "ma": "loi_suat_10n_gan_5",
-      "thu_tu": 4,
-      "tieu_de": "Lợi suất Mỹ 10 năm lùi về sát 5,00%, lợi suất 2 năm dưới 4,80% sau số việc làm",
+      "ma": "loi_suat_10y_5pct",
+      "thu_tu": 3,
+      "tieu_de": "Lợi suất trái phiếu Mỹ 10 năm quanh 5,00–5,02%, lợi suất thực cao tiếp tục đè giá vàng",
       "tang": "Thân",
+      "trang_thai": "Chín",
+      "tac_dong": "Tiêu cực",
+      "nguon": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+    },
+    {
+      "ma": "dau_giam_3_phien",
+      "thu_tu": 4,
+      "tieu_de": "Dầu giảm phiên thứ ba: Brent 89,89 USD, thấp nhất từ 23/11, bớt lo lạm phát",
+      "tang": "Ngọn",
       "trang_thai": "Chín",
       "tac_dong": "Tích cực",
       "nguon": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+      "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm"
     },
     {
-      "ma": "co_phieu_cong_nghe_ai",
+      "ma": "iran_hormuz",
       "thu_tu": 5,
-      "tieu_de": "Cổ phiếu công nghệ Mỹ bị bán mạnh vì lo ngại về AI, nhu cầu trú ẩn vào vàng tăng",
+      "tieu_de": "Căng thẳng Mỹ–Iran quanh eo Hormuz chỉ đỡ vàng hạn chế, dòng bán tài chính lấn át nhu cầu trú ẩn",
+      "tang": "Thân",
+      "trang_thai": "Mầm",
+      "tac_dong": "Trung tính",
+      "nguon": "Kitco",
+      "url": "https://www.kitco.com/news/article/2026-12-07/gold-retreats-below-3800-silver-slides-wall-street-selloff-deepens-kitco-pm"
+    },
+    {
+      "ma": "boj_tang_lai",
+      "thu_tu": 6,
+      "tieu_de": "Nhật được dự báo tăng lãi lên 1,5% vào tuần sau; USD/JPY quanh 160",
       "tang": "Ngọn",
       "trang_thai": "Mầm",
-      "tac_dong": "Tích cực",
-      "nguon": "Kitco",
-      "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
-    },
-    {
-      "ma": "my_iran_hormuz_dau",
-      "thu_tu": 6,
-      "tieu_de": "Căng thẳng Mỹ–Iran quanh eo Hormuz kéo dài, nhưng dầu giảm vì tồn kho Mỹ tăng bốn tuần liền",
-      "tang": "Thân",
-      "trang_thai": "Chín",
       "tac_dong": "Trung tính",
-      "nguon": "Morningstar (Dow Jones)",
-      "url": "https://www.morningstar.com/news/dow-jones/20261204932/oil-prices-extend-losses-as-global-supply-concerns-ease"
+      "nguon": "investingLive",
+      "url": "https://investinglive.com/news/investinglive-european-markets-wrap-dollar-retreats-but-equities-find-little-comfort"
     },
     {
-      "ma": "ty_gia_trung_tam",
+      "ma": "sjc_chenh_the_gioi",
       "thu_tu": 7,
-      "tieu_de": "Ngân hàng Nhà nước giữ nguyên tỷ giá trung tâm 25.700 đồng/USD ba phiên liên tiếp",
-      "tang": "Ngọn",
+      "tieu_de": "Vàng miếng SJC thấp hơn đỉnh tháng 3 hơn 50 triệu nhưng vẫn cao hơn thế giới khoảng 19 triệu/lượng",
+      "tang": "Thân",
       "trang_thai": "Chín",
       "tac_dong": "Trung tính",
       "nguon": "CafeF",
-      "url": "https://cafef.vn/gia-vang-tang-manh-sjc-len-1375-trieu-dong-luong-188261204151349102.chn"
+      "url": "https://cafef.vn/dien-bien-gia-vang-len-dinh-xuong-day-188261207185542232.chn"
     },
     {
-      "ma": "lai_suat_tiet_kiem",
+      "ma": "nhnn_hut_rong_0712",
       "thu_tu": 8,
-      "tieu_de": "Lãi suất tiết kiệm phân hóa: nhóm ngân hàng lớn quanh 5,4–5,5%/năm, vài ngân hàng nhỏ ưu đãi tới khoảng 9%/năm kèm điều kiện",
-      "tang": "Thân",
+      "tieu_de": "Ngân hàng Nhà nước hút ròng 22.229 tỷ đồng phiên 07/12, lãi suất qua đêm giữ 4,5%",
+      "tang": "Ngọn",
       "trang_thai": "Chín",
       "tac_dong": "Trung tính",
-      "nguon": "Index.vn",
-      "url": "https://index.vn/tin-tuc/lai-suat-ngay-hom-nay-6-12-2026-tien-gui-truc-tuyen-cham-7-lai-suat-cho-vay-tu-5-99"
+      "nguon": "Người Quan sát",
+      "url": "https://nguoiquansat.vn/phien-7-12-nhnn-hut-rong-22-229-ty-dong-lai-suat-qua-dem-neo-4-5-332258.html"
     }
   ]
 }
