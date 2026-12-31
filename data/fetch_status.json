@@ -1,5 +1,5 @@
 {
- "run_at": "2026-12-31T10:41:33+07:00",
+ "run_at": "2027-01-01T00:27:53+07:00",
  "steps": [
   {
    "step": "Giá vàng (Yahoo GC=F)",
@@ -9,7 +9,7 @@
   {
    "step": "Tỷ giá USD/VND (Vietcombank)",
    "ok": true,
-   "msg": "26220.0"
+   "msg": "26200.0"
   },
   {
    "step": "Giá trong nước (SJC)",
